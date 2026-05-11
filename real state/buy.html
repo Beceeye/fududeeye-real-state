@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="so">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guryo iib ah — Fududeeye Real Estate. Browse homes for sale in Mogadishu and Somalia." />
+    <meta name="theme-color" content="#0b5fa5" />
+    <title>Guryo Iib ah | Fududeeye Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="buy">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></span>
+          <span>Fududeeye Real Estate</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="buy.html" aria-current="page"><span class="lang-so">Iib</span><span class="lang-en">Buy</span></a>
+          <a href="rent.html"><span class="lang-so">Kiray</span><span class="lang-en">Rent</span></a>
+          <a href="about.html"><span class="lang-so">Naga</span><span class="lang-en">About</span></a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="lang-toggle" aria-label="Toggle language">EN</button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+          <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="buy.html"><span class="lang-so">Guryo Iib ah</span><span class="lang-en">Homes for Sale</span></a>
+        <a href="rent.html"><span class="lang-so">Guryo Kiray ah</span><span class="lang-en">Homes for Rent</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="section-inner">
+          <h1><span class="lang-so">Guryo Iib ah</span><span class="lang-en">Homes for Sale</span></h1>
+          <p><span class="lang-so">Xulo guryo tayo sare leh oo diyaar u ah iibsiga.</span><span class="lang-en">Explore quality listings ready for purchase across Somalia.</span></p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="list-title">
+        <div class="section-inner">
+          <form id="listing-filters" class="search-card reveal" style="margin-bottom:2rem">
+            <div class="search-grid">
+              <div class="field">
+                <label for="filter-location"><span class="lang-so">Goobta</span><span class="lang-en">Location</span></label>
+                <input id="filter-location" type="text" placeholder="Muqdisho…" />
+              </div>
+              <div class="field">
+                <label for="filter-max"><span class="lang-so">Ugu badnaan qiimo (USD)</span><span class="lang-en">Max price (USD)</span></label>
+                <input id="filter-max" type="number" min="0" placeholder="300000" />
+              </div>
+              <div class="field" style="opacity:0;pointer-events:none">
+                <label>&nbsp;</label>
+                <input disabled />
+              </div>
+              <button type="submit" class="btn btn-primary search-submit"><span class="lang-so">Codsiga</span><span class="lang-en">Apply</span></button>
+            </div>
+          </form>
+          <h2 class="visually-hidden" id="list-title">Listings</h2>
+          <div class="property-grid" id="listing-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="logo" href="index.html" style="color:#fff;margin-bottom:1rem">
+            <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></span>
+            <span>Fududeeye Real Estate</span>
+          </a>
+          <p style="max-width:320px;opacity:0.85">Somalia · Real estate you can trust.</p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Explore</h3>
+          <p><a href="buy.html">Homes for Sale</a></p>
+          <p><a href="rent.html">Homes for Rent</a></p>
+          <p><a href="about.html">About</a></p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Contact</h3>
+          <p><a href="contact.html">Get in touch</a></p>
+          <p><a href="https://wa.me/252612345678">WhatsApp</a></p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Visit</h3>
+          <p>Mogadishu, Somalia</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="y"></span> Fududeeye Real Estate.</p>
+    </footer>
+    <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

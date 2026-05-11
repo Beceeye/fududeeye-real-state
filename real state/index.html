@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="so">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Fududeeye Real Estate — guryo iib ah iyo kiray ah Muqdisho iyo Soomaaliya. Hel gurigaaga riyada. Buy and rent homes in Somalia."
+    />
+    <meta name="keywords" content="Fududeeye, real estate Somalia, guri iib, guri kiray, Mogadishu property" />
+    <meta name="theme-color" content="#0b5fa5" />
+    <meta property="og:title" content="Fududeeye Real Estate | Somalia" />
+    <meta property="og:description" content="Hel Gurigaaga Riyada — iibso ama kirayso guryo Muqdisho iyo Soomaaliya." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="so_SO" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Fududeeye Real Estate | Guryo Iib & Kiray — Somalia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">U gudub waxyaabaha muhiimka ah</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="Fududeeye Real Estate home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+          </span>
+          <span>Fududeeye Real Estate</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="buy.html"><span class="lang-so">Iib</span><span class="lang-en">Buy</span></a>
+          <a href="rent.html"><span class="lang-so">Kiray</span><span class="lang-en">Rent</span></a>
+          <a href="about.html"><span class="lang-so">Naga</span><span class="lang-en">About</span></a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="lang-toggle" aria-label="Toggle language">EN</button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+          <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="buy.html"><span class="lang-so">Guryo Iib ah</span><span class="lang-en">Homes for Sale</span></a>
+        <a href="rent.html"><span class="lang-so">Guryo Kiray ah</span><span class="lang-en">Homes for Rent</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" role="img" aria-label="Luxury homes"></div>
+        <div class="hero-content">
+          <p class="hero-badge">
+            <span class="lang-so">Soomaaliya · Muqdisho & magaalooyin kale</span>
+            <span class="lang-en">Somalia · Mogadishu & beyond</span>
+          </p>
+          <h1 id="hero-title">Fududeeye Real Estate</h1>
+          <p class="hero-sub">
+            <span class="lang-so">Hel Gurigaaga Riyada – Iibso ama Kirayso Si Fudud</span>
+            <span class="lang-en">Find your dream home — buy or rent with ease</span>
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-accent" href="buy.html"><span class="lang-so">Guri Iibso</span><span class="lang-en">Buy a home</span></a>
+            <a class="btn btn-outline" href="rent.html" style="border-color:#fff;color:#fff;background:rgba(255,255,255,0.08)">
+              <span class="lang-so">Guri Kirayso</span><span class="lang-en">Rent a home</span>
+            </a>
+          </div>
+          <form class="search-card" id="hero-search" role="search" aria-label="Search properties">
+            <div class="search-grid">
+              <div class="field">
+                <label for="search-location"><span class="lang-so">Goobta</span><span class="lang-en">Location</span></label>
+                <input id="search-location" name="location" type="text" placeholder="Hodan, KM4…" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="search-price"><span class="lang-so">Ugu badnaan qiimo</span><span class="lang-en">Max price (USD)</span></label>
+                <input id="search-price" name="max" type="number" min="0" placeholder="250000" />
+              </div>
+              <div class="field">
+                <label for="search-type"><span class="lang-so">Nooca guriga</span><span class="lang-en">Property type</span></label>
+                <select id="search-type" name="type">
+                  <option value="all">Dhammaan · All</option>
+                  <option value="sale">Iib · For sale</option>
+                  <option value="rent">Kiray · For rent</option>
+                </select>
+              </div>
+              <button class="btn btn-primary search-submit" type="submit">
+                <span class="lang-so">Raadi</span><span class="lang-en">Search</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker"><span class="lang-so">Xulasho</span><span class="lang-en">Curated</span></p>
+              <h2 class="section-title" id="featured-title">
+                <span class="lang-so">Guryo La Taageeray</span><span class="lang-en">Featured Properties</span>
+              </h2>
+            </div>
+          </div>
+          <div class="filters-bar reveal" role="group" aria-label="Filters">
+            <button type="button" class="chip is-active" data-filter="all"><span class="lang-so">Dhammaan</span><span class="lang-en">All</span></button>
+            <button type="button" class="chip" data-filter="sale"><span class="lang-so">Iib</span><span class="lang-en">For sale</span></button>
+            <button type="button" class="chip" data-filter="rent"><span class="lang-so">Kiray</span><span class="lang-en">For rent</span></button>
+          </div>
+          <div class="property-grid" id="featured-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0" aria-labelledby="stats-title">
+        <div class="section-inner">
+          <h2 class="visually-hidden" id="stats-title">Statistics</h2>
+          <div class="stats-row">
+            <div class="stat-card reveal">
+              <div class="stat-value" data-counter="320">0</div>
+              <div class="stat-label"><span class="lang-so">Guryo diiwaan gashan</span><span class="lang-en">Listed homes</span></div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-value" data-counter="1850">0</div>
+              <div class="stat-label"><span class="lang-so">Macaamiil ku qanacsan</span><span class="lang-en">Happy clients</span></div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-value" data-counter="12">0</div>
+              <div class="stat-label"><span class="lang-so">Sano waayo-aragnimo</span><span class="lang-en">Years experience</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" aria-labelledby="testimonials-title">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Warka macaamiisha</p>
+              <h2 class="section-title" id="testimonials-title">
+                <span class="lang-so">Maxay yiraahdaan?</span><span class="lang-en">Testimonials</span>
+              </h2>
+            </div>
+          </div>
+          <div class="testimonial-grid">
+            <blockquote class="quote-card reveal">
+              <p class="lang-so">“Hawsha way fududeen, waxaan helnay guriga aan rabnay muddo gaaban gudihiis.”</p>
+              <p class="lang-en">“They made it simple — we found the home we wanted in a short time.”</p>
+              <footer><div class="quote-author">Amina H.</div><div class="quote-role">Hodan</div></footer>
+            </blockquote>
+            <blockquote class="quote-card reveal">
+              <p class="lang-so">“Adeeg xirfad leh, qiimeyn sax ah, iyo isgaarsiin joogto ah.”</p>
+              <p class="lang-en">“Professional service, accurate pricing, and clear communication.”</p>
+              <footer><div class="quote-author">Mohamed K.</div><div class="quote-role">KM4</div></footer>
+            </blockquote>
+            <blockquote class="quote-card reveal">
+              <p class="lang-so">“Ku habboon kiray iyo iib — waxaan ku talinaynaa qoyska.”</p>
+              <p class="lang-en">“Great for rentals and purchases — we recommend them to family.”</p>
+              <footer><div class="quote-author">Sahra A.</div><div class="quote-role">Liido</div></footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="logo" href="index.html" style="color:#fff;margin-bottom:1rem">
+            <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></span>
+            <span>Fududeeye Real Estate</span>
+          </a>
+          <p style="max-width:320px;opacity:0.85;line-height:1.6">
+            <span class="lang-so">Barxad guryo casri ah oo lagu kalsoonaan karo Soomaaliya.</span>
+            <span class="lang-en">A modern, trustworthy real estate platform for Somalia.</span>
+          </p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Explore</h3>
+          <p><a href="buy.html">Homes for Sale</a></p>
+          <p><a href="rent.html">Homes for Rent</a></p>
+          <p><a href="about.html">About Us</a></p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Contact</h3>
+          <p><a href="tel:+252612345678">+252 61 234 5678</a></p>
+          <p><a href="mailto:info@fududeeye.com">info@fududeeye.com</a></p>
+          <p><a href="https://wa.me/252612345678" rel="noopener">WhatsApp</a></p>
+        </div>
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:0.75rem;color:#ffe566">Visit</h3>
+          <p>Makka Al Mukarama Rd<br />Mogadishu, Somalia</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="y"></span> Fududeeye Real Estate. <span class="lang-so">Xuquuqda daabacaadda way dhawran yihiin.</span><span class="lang-en">All rights reserved.</span></p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

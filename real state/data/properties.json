@@ -1,0 +1,171 @@
+[
+  {
+    "id": "1",
+    "title": "Villa Modern ah — Hodan",
+    "titleEn": "Modern Villa — Hodan",
+    "price": 285000,
+    "currency": "USD",
+    "type": "sale",
+    "location": "Hodan, Muqdisho",
+    "locationEn": "Hodan, Mogadishu",
+    "beds": 5,
+    "baths": 4,
+    "area": 420,
+    "description": "Guri ballaaran oo casri ah oo leh beerta quruxda badan, ilaalayn 24 saac, iyo meel gaar ah oo loogu talagalay baabuurta. Ku habboon qoys weyn.",
+    "descriptionEn": "Spacious contemporary villa with landscaped garden, 24-hour security, and private parking. Ideal for large families.",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Duplex cajiib ah — Wadada Maka",
+    "titleEn": "Stunning Duplex — Makka Al Mukarama",
+    "price": 195000,
+    "currency": "USD",
+    "type": "sale",
+    "location": "Wadada Maka, Muqdisho",
+    "locationEn": "Makka Al Mukarama Road, Mogadishu",
+    "beds": 4,
+    "baths": 3,
+    "area": 310,
+    "description": "Duplex cusub oo leh dabaq laba jibbaaran, jikada casriga ah, iyo muuqaal waddo weyn.",
+    "descriptionEn": "New duplex with two floors, modern kitchen, and views over the main boulevard.",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600573472558-18c302f11d0d?w=1200&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "Guri dhexe — Xamar Wayne",
+    "titleEn": "Townhouse — Hamar Weyne",
+    "price": 125000,
+    "currency": "USD",
+    "type": "sale",
+    "location": "Xamar Wayne, Muqdisho",
+    "locationEn": "Hamar Weyne, Mogadishu",
+    "beds": 3,
+    "baths": 2,
+    "area": 180,
+    "description": "Guri dhexe oo nadiif ah oo ku yaal xaafadda taariikhiga ah, u dhow dukaamada iyo iskuulada.",
+    "descriptionEn": "Clean townhouse in a historic neighborhood, close to shops and schools.",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154084-4e5fe7c39198?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1200&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "4",
+    "title": "Apartment Premium — KM4",
+    "titleEn": "Premium Apartment — KM4",
+    "price": 850,
+    "currency": "USD",
+    "type": "rent",
+    "period": "month",
+    "location": "KM4, Muqdisho",
+    "locationEn": "KM4, Mogadishu",
+    "beds": 3,
+    "baths": 2,
+    "area": 140,
+    "description": "Apartment cusub oo leh koronto joogto ah, internet xawaare sare, iyo ilaalayn.",
+    "descriptionEn": "New apartment with stable power, high-speed internet, and security.",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80",
+      "https://images.unsplash.com/photo-1560448075-bb485b067938?w=1200&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "5",
+    "title": "Guri Kiray — Shangaani",
+    "titleEn": "Rental Home — Shangani",
+    "price": 1200,
+    "currency": "USD",
+    "type": "rent",
+    "period": "month",
+    "location": "Shangaani, Muqdisho",
+    "locationEn": "Shangani, Mogadishu",
+    "beds": 4,
+    "baths": 3,
+    "area": 220,
+    "description": "Guri ballaaran oo ku habboon xafiisyada ama qoys, meel dhexe oo wanaagsan.",
+    "descriptionEn": "Spacious home suitable for office or family use, excellent central location.",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": "6",
+    "title": "Penthouse Rooftop — Liido",
+    "titleEn": "Rooftop Penthouse — Lido",
+    "price": 1500,
+    "currency": "USD",
+    "type": "rent",
+    "period": "month",
+    "location": "Liido Beach, Muqdisho",
+    "locationEn": "Lido Beach, Mogadishu",
+    "beds": 3,
+    "baths": 3,
+    "area": 200,
+    "description": "Penthouse leh rooftop qurux badan, muuqaal badda, iyo qolka fadhiga.",
+    "descriptionEn": "Penthouse with stunning rooftop, sea views, and lounge area.",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "7",
+    "title": "Guri Iib — Wadada Jidka Warshadaha",
+    "titleEn": "House for Sale — Industrial Road",
+    "price": 98000,
+    "currency": "USD",
+    "type": "sale",
+    "location": "Wadada Warshadaha, Muqdisho",
+    "locationEn": "Industrial Road, Mogadishu",
+    "beds": 3,
+    "baths": 2,
+    "area": 165,
+    "description": "Qiimo macquul ah, guri cusub oo dhammaystiran, meel u dhow warshadaha iyo gaadiidka.",
+    "descriptionEn": "Affordable price, completed new home near logistics hubs.",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": "8",
+    "title": "Studio Casri — Garowe",
+    "titleEn": "Modern Studio — Garowe",
+    "price": 350,
+    "currency": "USD",
+    "type": "rent",
+    "period": "month",
+    "location": "Garowe, Puntland",
+    "locationEn": "Garowe, Puntland",
+    "beds": 1,
+    "baths": 1,
+    "area": 45,
+    "description": "Studio nadiif ah oo ku habboon hal qof ama shaqaale, dhammaan alaabta lagu dhisay.",
+    "descriptionEn": "Clean studio for individuals or professionals, fully furnished.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80"
+    ],
+    "featured": false
+  }
+]
